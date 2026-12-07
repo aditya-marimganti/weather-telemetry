@@ -1,0 +1,12 @@
+# Secret keys: never upload these
+*.key
+
+# Created when the program runs
+readings.csv
+__pycache__/
+
+# Local environment and editor files
+venv/
+.venv/
+.vscode/
+.idea/
